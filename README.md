@@ -706,3 +706,8 @@ psobf -i sample.ps1 -o payload.txt -level 4 -noexec
 ## Legal
 
 This project is for **educational** and **authorized** testing only. You are solely responsible for your usage. The authors and contributors assume no liability for direct or indirect damages.
+
+## See also
+
+[PowerShell Pro Obfuscator](https://www.pelock.com/products/powershell-pro-obfuscator) — commercial virtualization/obfuscation for PowerShell you **own** and distribute (contrasts with lightweight open obfuscators). [VS Code extension](https://github.com/PELock/PowerShell-Pro-Obfuscator-VSCode-Extension).
+
